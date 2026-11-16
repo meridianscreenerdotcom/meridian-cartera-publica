@@ -1,6 +1,6 @@
 {
   "creada": "2026-09-01",
-  "efectivo": 135.83,
+  "efectivo": 166.66,
   "aportado_total": 10300.03,
   "posiciones": {
     "GFI": {
@@ -480,9 +480,14 @@
       "fecha": "2026-11-09",
       "valor": 10417.4,
       "aportado": 10300.03
+    },
+    {
+      "fecha": "2026-11-16",
+      "valor": 10667.78,
+      "aportado": 10300.03
     }
   ],
-  "ultima_revision_dividendos": "2026-11-09",
+  "ultima_revision_dividendos": "2026-11-16",
   "dividendos": [
     {
       "fecha": "2026-09-03",
@@ -528,9 +533,18 @@
       "retencion_pct": 15.0,
       "retenido_eur": 1.43,
       "neto_eur": 8.12
+    },
+    {
+      "fecha": "2026-11-10",
+      "ticker": "HTGC",
+      "pais": "United States",
+      "bruto_eur": 36.27,
+      "retencion_pct": 15.0,
+      "retenido_eur": 5.44,
+      "neto_eur": 30.83
     }
   ],
-  "dividendos_netos_acumulados": 39.05,
-  "dividendos_brutos_acumulados": 49.6,
-  "retencion_acumulada": 10.56
+  "dividendos_netos_acumulados": 69.88,
+  "dividendos_brutos_acumulados": 85.87,
+  "retencion_acumulada": 16.0
 }

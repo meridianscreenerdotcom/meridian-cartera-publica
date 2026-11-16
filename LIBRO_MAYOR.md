@@ -1,7 +1,7 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-11-09T14:05:16+00:00 UTC
+Última actualización de este libro: 2026-11-16T14:05:20+00:00 UTC
 
 Aportado total: 10300.03 €  
 Comisiones pagadas: 52.68 €
@@ -44,6 +44,7 @@ Comisiones pagadas: 52.68 €
 | 2026-09-11 | GFI | South Africa | 21.98 | 20.0% | 17.58 |
 | 2026-09-21 | LOGN.SW | Switzerland | 10.08 | 35.0% | 6.55 |
 | 2026-10-02 | BMY | United States | 9.55 | 15.0% | 8.12 |
+| 2026-11-10 | HTGC | United States | 36.27 | 15.0% | 30.83 |
 
 ---
 *Huella SHA-256 de los movimientos en este commit: `c5aeb3dc0f1cb8024c05c64dfe90796ae7b84cdc4165d47ca1ee4e8db91450e1`*
