@@ -1,6 +1,6 @@
 {
   "creada": "2026-09-01",
-  "efectivo": 166.66,
+  "efectivo": 276.3,
   "aportado_total": 10300.03,
   "posiciones": {
     "GFI": {
@@ -55,26 +55,6 @@
       "z_compra": 1.995,
       "moneda": "USD",
       "precio_compra_nativo": 67.074444,
-      "cambio_compra": 0.8624,
-      "reconstruido": true,
-      "metodo": "yf_1h:USDEUR=X@2026-09-01T15:00Z",
-      "fecha_reconstruccion": "2026-09-05",
-      "validacion": "OK",
-      "z_compra_origen": "2026-09-01",
-      "z_compra_reconstruido": true
-    },
-    "INCY": {
-      "empresa": "Incyte Corporation",
-      "sector": "Healthcare",
-      "pais": "United States",
-      "participaciones": 9.0,
-      "coste_eur": 957.8,
-      "precio_compra_eur": 106.3265,
-      "fecha_compra": "2026-09-01",
-      "nota_compra": 7.8,
-      "z_compra": 1.995,
-      "moneda": "USD",
-      "precio_compra_nativo": 123.291397,
       "cambio_compra": 0.8624,
       "reconstruido": true,
       "metodo": "yf_1h:USDEUR=X@2026-09-01T15:00Z",
@@ -190,6 +170,20 @@
       "moneda": "CHF",
       "precio_compra_nativo": 83.14,
       "cambio_compra": 1.0591000318527222
+    },
+    "HAS": {
+      "empresa": "Hasbro, Inc.",
+      "sector": "Consumer Cyclical",
+      "pais": "United States",
+      "participaciones": 8.0,
+      "coste_eur": 882.9,
+      "precio_compra_eur": 110.2494,
+      "fecha_compra": "2026-11-16",
+      "nota_compra": 7.9,
+      "z_compra": 1.985,
+      "moneda": "USD",
+      "precio_compra_nativo": 121.42,
+      "cambio_compra": 0.9079999923706055
     }
   },
   "movimientos": [
@@ -408,6 +402,24 @@
       "participaciones": 0.0,
       "comision": 0.86,
       "motivo": "Comisión de IBKR de la compra de HAFN del 08/09 (1 USD = 0,86 €) que no se apuntó porque el aviso de la comisión no llegó a tiempo; se registra aparte, sin tocar el movimiento original (corrección del 06/10/2026)"
+    },
+    {
+      "fecha": "2026-11-16",
+      "tipo": "VENTA",
+      "ticker": "INCY",
+      "importe_eur": 993.47,
+      "participaciones": 9.0,
+      "comision": 0.9285,
+      "motivo": "Nota 6.4, se sustituye por HAS · precio real 110.3856 €"
+    },
+    {
+      "fecha": "2026-11-16",
+      "tipo": "COMPRA",
+      "ticker": "HAS",
+      "importe_eur": 882.9,
+      "participaciones": 8.0,
+      "comision": 0.908,
+      "motivo": "Sustituye a INCY (nota 7.9) · precio real 110.2494 €"
     }
   ],
   "historico": [

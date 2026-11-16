@@ -1,10 +1,10 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-11-16T14:05:20+00:00 UTC
+Última actualización de este libro: 2026-11-16T14:41:25+00:00 UTC
 
 Aportado total: 10300.03 €  
-Comisiones pagadas: 52.68 €
+Comisiones pagadas: 54.51 €
 
 ## Movimientos (orden cronológico)
 
@@ -34,6 +34,8 @@ Comisiones pagadas: 52.68 €
 | 2026-09-28 | COSTE_FX | - | 0.00 | 0.0000 | 1.76 | Conversión de divisa del lote · conversiones de rotación y repatriación IDEALPRO |
 | 2026-10-06 | COSTE_FX | GFI | 0.00 | 0.0000 | 0.86 | Comisión de IBKR de la compra de GFI del 01/09 (1 USD = 0,86 €) que no se apuntó porque el aviso de la comisión no llegó a tiempo; se registra aparte, sin tocar el movimiento original (corrección del 06/10/2026) |
 | 2026-10-06 | COSTE_FX | HAFN | 0.00 | 0.0000 | 0.86 | Comisión de IBKR de la compra de HAFN del 08/09 (1 USD = 0,86 €) que no se apuntó porque el aviso de la comisión no llegó a tiempo; se registra aparte, sin tocar el movimiento original (corrección del 06/10/2026) |
+| 2026-11-16 | VENTA | INCY | 993.47 | 9.0000 | 0.93 | Nota 6.4, se sustituye por HAS · precio real 110.3856 € |
+| 2026-11-16 | COMPRA | HAS | 882.90 | 8.0000 | 0.91 | Sustituye a INCY (nota 7.9) · precio real 110.2494 € |
 
 ## Dividendos cobrados
 
@@ -47,5 +49,5 @@ Comisiones pagadas: 52.68 €
 | 2026-11-10 | HTGC | United States | 36.27 | 15.0% | 30.83 |
 
 ---
-*Huella SHA-256 de los movimientos en este commit: `c5aeb3dc0f1cb8024c05c64dfe90796ae7b84cdc4165d47ca1ee4e8db91450e1`*
+*Huella SHA-256 de los movimientos en este commit: `6e7c480531386493e976651104f00feb8e74eeaddb0f899950f2f55378ec5216`*
 *Esta huella cambia si se añade, borra o edita cualquier movimiento — compárala entre commits para detectar cualquier alteración retroactiva.*
