@@ -1,6 +1,6 @@
 {
   "creada": "2026-09-01",
-  "efectivo": 280.65,
+  "efectivo": 43.87,
   "aportado_total": 10300.03,
   "posiciones": {
     "GFI": {
@@ -87,8 +87,8 @@
       "empresa": "Suncor Energy  Inc.",
       "sector": "Energy",
       "pais": "Canada",
-      "participaciones": 16.0,
-      "coste_eur": 938.38,
+      "participaciones": 20.0,
+      "coste_eur": 1173.34,
       "precio_compra_eur": 58.5951,
       "fecha_compra": "2026-09-01",
       "nota_compra": 7.7,
@@ -420,6 +420,24 @@
       "participaciones": 8.0,
       "comision": 0.908,
       "motivo": "Sustituye a INCY (nota 7.9) · precio real 110.2494 €"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tipo": "COSTE_FX",
+      "ticker": "-",
+      "importe_eur": 0.0,
+      "participaciones": 0.0,
+      "comision": 1.82,
+      "motivo": "Conversión de divisa del lote · conversiones IDEALPRO"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tipo": "COMPRA",
+      "ticker": "SU",
+      "importe_eur": 234.96,
+      "participaciones": 4.0,
+      "comision": 0.9141,
+      "motivo": "Barrido de liquidez: refuerzo de posición existente · precio real 58.5115 €"
     }
   ],
   "historico": [

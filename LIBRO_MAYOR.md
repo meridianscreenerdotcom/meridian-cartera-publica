@@ -1,10 +1,10 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-11-23T14:05:23+00:00 UTC
+Última actualización de este libro: 2026-11-23T14:41:21+00:00 UTC
 
 Aportado total: 10300.03 €  
-Comisiones pagadas: 54.51 €
+Comisiones pagadas: 57.25 €
 
 ## Movimientos (orden cronológico)
 
@@ -36,6 +36,8 @@ Comisiones pagadas: 54.51 €
 | 2026-10-06 | COSTE_FX | HAFN | 0.00 | 0.0000 | 0.86 | Comisión de IBKR de la compra de HAFN del 08/09 (1 USD = 0,86 €) que no se apuntó porque el aviso de la comisión no llegó a tiempo; se registra aparte, sin tocar el movimiento original (corrección del 06/10/2026) |
 | 2026-11-16 | VENTA | INCY | 993.47 | 9.0000 | 0.93 | Nota 6.4, se sustituye por HAS · precio real 110.3856 € |
 | 2026-11-16 | COMPRA | HAS | 882.90 | 8.0000 | 0.91 | Sustituye a INCY (nota 7.9) · precio real 110.2494 € |
+| 2026-11-23 | COSTE_FX | - | 0.00 | 0.0000 | 1.82 | Conversión de divisa del lote · conversiones IDEALPRO |
+| 2026-11-23 | COMPRA | SU | 234.96 | 4.0000 | 0.91 | Barrido de liquidez: refuerzo de posición existente · precio real 58.5115 € |
 
 ## Dividendos cobrados
 
@@ -50,5 +52,5 @@ Comisiones pagadas: 54.51 €
 | 2026-11-18 | HAS | United States | 5.12 | 15.0% | 4.35 |
 
 ---
-*Huella SHA-256 de los movimientos en este commit: `6e7c480531386493e976651104f00feb8e74eeaddb0f899950f2f55378ec5216`*
+*Huella SHA-256 de los movimientos en este commit: `ef52bc66a79164451d89dad511be93c815626c39e45b3e5731398f137f9f37a2`*
 *Esta huella cambia si se añade, borra o edita cualquier movimiento — compárala entre commits para detectar cualquier alteración retroactiva.*
