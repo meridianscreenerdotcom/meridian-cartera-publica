@@ -1,7 +1,7 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-11-16T14:41:25+00:00 UTC
+Última actualización de este libro: 2026-11-23T14:05:23+00:00 UTC
 
 Aportado total: 10300.03 €  
 Comisiones pagadas: 54.51 €
@@ -47,6 +47,7 @@ Comisiones pagadas: 54.51 €
 | 2026-09-21 | LOGN.SW | Switzerland | 10.08 | 35.0% | 6.55 |
 | 2026-10-02 | BMY | United States | 9.55 | 15.0% | 8.12 |
 | 2026-11-10 | HTGC | United States | 36.27 | 15.0% | 30.83 |
+| 2026-11-18 | HAS | United States | 5.12 | 15.0% | 4.35 |
 
 ---
 *Huella SHA-256 de los movimientos en este commit: `6e7c480531386493e976651104f00feb8e74eeaddb0f899950f2f55378ec5216`*

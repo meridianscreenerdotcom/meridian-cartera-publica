@@ -1,6 +1,6 @@
 {
   "creada": "2026-09-01",
-  "efectivo": 276.3,
+  "efectivo": 280.65,
   "aportado_total": 10300.03,
   "posiciones": {
     "GFI": {
@@ -497,9 +497,14 @@
       "fecha": "2026-11-16",
       "valor": 10667.78,
       "aportado": 10300.03
+    },
+    {
+      "fecha": "2026-11-23",
+      "valor": 10032.71,
+      "aportado": 10300.03
     }
   ],
-  "ultima_revision_dividendos": "2026-11-16",
+  "ultima_revision_dividendos": "2026-11-23",
   "dividendos": [
     {
       "fecha": "2026-09-03",
@@ -554,9 +559,18 @@
       "retencion_pct": 15.0,
       "retenido_eur": 5.44,
       "neto_eur": 30.83
+    },
+    {
+      "fecha": "2026-11-18",
+      "ticker": "HAS",
+      "pais": "United States",
+      "bruto_eur": 5.12,
+      "retencion_pct": 15.0,
+      "retenido_eur": 0.77,
+      "neto_eur": 4.35
     }
   ],
-  "dividendos_netos_acumulados": 69.88,
-  "dividendos_brutos_acumulados": 85.87,
-  "retencion_acumulada": 16.0
+  "dividendos_netos_acumulados": 74.23,
+  "dividendos_brutos_acumulados": 90.99,
+  "retencion_acumulada": 16.77
 }
