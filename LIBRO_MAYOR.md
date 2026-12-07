@@ -1,7 +1,7 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-11-30T14:05:17+00:00 UTC
+Última actualización de este libro: 2026-12-07T14:05:18+00:00 UTC
 
 Aportado total: 10300.03 €  
 Comisiones pagadas: 57.25 €
@@ -51,6 +51,8 @@ Comisiones pagadas: 57.25 €
 | 2026-11-10 | HTGC | United States | 36.27 | 15.0% | 30.83 |
 | 2026-11-18 | HAS | United States | 5.12 | 15.0% | 4.35 |
 | 2026-11-25 | NEM | United States | 2.15 | 15.0% | 1.83 |
+| 2026-11-30 | ALL | United States | 3.98 | 15.0% | 3.38 |
+| 2026-12-03 | SU | Canada | 8.54 | 15.0% | 7.26 |
 
 ---
 *Huella SHA-256 de los movimientos en este commit: `ef52bc66a79164451d89dad511be93c815626c39e45b3e5731398f137f9f37a2`*
