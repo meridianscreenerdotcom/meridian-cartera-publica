@@ -1,7 +1,7 @@
 # Libro mayor — MeridIAn Screener
 
 Cartera creada: 2026-09-01  
-Última actualización de este libro: 2026-12-07T14:05:18+00:00 UTC
+Última actualización de este libro: 2026-12-14T14:05:17+00:00 UTC
 
 Aportado total: 10300.03 €  
 Comisiones pagadas: 57.25 €
