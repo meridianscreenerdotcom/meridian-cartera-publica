@@ -535,9 +535,14 @@
       "fecha": "2026-12-14",
       "valor": 10623.85,
       "aportado": 10300.03
+    },
+    {
+      "fecha": "2026-12-21",
+      "valor": 10475.03,
+      "aportado": 10300.03
     }
   ],
-  "ultima_revision_dividendos": "2026-12-14",
+  "ultima_revision_dividendos": "2026-12-21",
   "dividendos": [
     {
       "fecha": "2026-09-03",
